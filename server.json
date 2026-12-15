@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.sepehr071/e-estekhdam-mcp",
+  "title": "E-Estekhdam jobs",
+  "description": "Read-only E-Estekhdam job search, requirements, benefits and public hiring announcements.",
+  "repository": {
+    "url": "https://github.com/sepehr071/e-estekhdam-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/sepehr071/e-estekhdam-mcp",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "e-estekhdam-mcp",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "E_ESTEKHDAM_MCP_PROXY",
+          "description": "Optional HTTP proxy URL or comma-separated list for E-Estekhdam. Requests go directly to the site by default. System proxy settings are ignored.",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

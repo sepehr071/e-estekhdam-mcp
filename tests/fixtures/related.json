@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "data": [
+    {
+      "uuid": "wwl56",
+      "title": "استخدام حسابدار در ماشین سازی امیدی کارن لاهیج در لاهیجان",
+      "short_title": "حسابدار",
+      "contract": [
+        "تمام وقت"
+      ],
+      "brand_name": "ماشین سازی امیدی کارن لاهیج",
+      "brand_sector": "صنایع تولیدی",
+      "provinces": [
+        "گیلان"
+      ],
+      "location": "لاهیجان",
+      "salary": null,
+      "expired": false,
+      "url": "/kwwl56-sample"
+    }
+  ]
+}

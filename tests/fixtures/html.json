@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "data": {
+    "uuid": "q3hiu",
+    "date": "2026-12-14",
+    "validThrough": "2027-03-12",
+    "type": "html",
+    "contract": [
+      "full"
+    ],
+    "title": "استخدام حسابدار",
+    "employer": {
+      "name": "شرکت نمونه"
+    },
+    "location": {
+      "text": "تهران"
+    },
+    "url": "/kq3hiu-sample",
+    "content": "<table><tr><td>حسابدار</td><td><ul><li>تسلط به اکسل</li></ul></td><td>بیمه</td></tr></table>"
+  }
+}

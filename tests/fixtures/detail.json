@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "data": {
+    "uuid": "624ye",
+    "title": "استخدام حسابدار در حسن آباد فشافویه تهران",
+    "date": "2026-11-02",
+    "validThrough": "2026-12-14",
+    "type": "pro",
+    "contract": [
+      "full"
+    ],
+    "salary": "35 تا 45 میلیون تومان",
+    "show_salary": true,
+    "province": "تهران",
+    "employer": {
+      "name": " عدالت فنر طراحی و تولید انواع فنر های صنعتی",
+      "activeJobs": 2
+    },
+    "location": {
+      "text": "استان تهران، حسن آباد فشافویه"
+    },
+    "url": "/k624ye-sample",
+    "otherqualifications": [
+      "تجربه کار با اکسل"
+    ],
+    "benefits": [
+      "بیمه"
+    ]
+  }
+}
